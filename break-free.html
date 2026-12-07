@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Break Free — Escape Strategy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="matrix-rain" id="matrixRain"></div>
+    
+    <nav class="main-nav">
+        <button class="hamburger-menu" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="hamburger-icon"></span>
+        </button>
+        <div class="nav-container">
+            <a href="index.html" class="nav-link">WAKE UP</a>
+            <a href="the-trap.html" class="nav-link">THE TRAP</a>
+            <a href="the-feed.html" class="nav-link">THE FEED</a>
+            <a href="addiction.html" class="nav-link">ADDICTION</a>
+            <a href="the-choice.html" class="nav-link">THE CHOICE</a>
+            <a href="break-free.html" class="nav-link" aria-current="page">BREAK FREE</a>
+            <a href="reality.html" class="nav-link">REALITY</a>
+            <a href="warning.html" class="nav-link">WARNING</a>
+            <a href="artist.html" class="nav-link">ARTIST MODE</a>
+            <a href="contact.html" class="nav-link">ABOUT</a>
+        </div>
+    </nav>
+
+    <main class="trap-container">
+        <header class="page-header">
+            <h1>BREAK FREE</h1>
+            <p class="subtitle">Your Escape Plan</p>
+        </header>
+
+        <section class="content-section">
+            <h2>You've Chosen to Wake Up</h2>
+            <p>
+                Good. The hardest part is done—you've admitted the problem exists. Now comes the work of breaking free. 
+                This won't be easy. The algorithm is sophisticated, and you're fighting habits built over years. But it is 
+                possible.
+            </p>
+            <p>
+                Here's your escape plan.
+            </p>
+        </section>
+
+        <section class="content-section" style="background: rgba(0, 255, 65, 0.1);">
+            <h2>Random Alternative Action Generator</h2>
+            <p>
+                Feeling the urge to scroll? Click below for an alternative action:
+            </p>
+            <button id="generateBtn" style="background: var(--matrix-green); color: var(--matrix-bg); border: none; padding: 1rem 2rem; font-family: 'Courier New', monospace; font-size: 1rem; cursor: pointer; margin: 1rem 0;">
+                GENERATE ALTERNATIVE
+            </button>
+            <p id="alternativeOutput" style="font-size: 1.2rem; margin-top: 1rem; min-height: 2rem;"></p>
+        </section>
+    <section class="content-section artist-note"><h2>ART / SURVEILLANCE</h2><p>Publish a personal website, exchange links with other artists, organize small exhibitions and invite direct feedback. These approaches prioritize relationships over engagement metrics.</p><p><a href="artist.html">Enter Artist Mode →</a></p></section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Freedom isn't given. It's taken back, one choice at a time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAKE UP — Escape the Algorithm</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="matrix-rain" id="matrixRain"></div>
+    
+    <nav class="main-nav">
+        <button class="hamburger-menu" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="hamburger-icon"></span>
+        </button>
+        <div class="nav-container">
+            <a href="index.html" class="nav-link" aria-current="page">WAKE UP</a>
+            <a href="the-trap.html" class="nav-link">THE TRAP</a>
+            <a href="the-feed.html" class="nav-link">THE FEED</a>
+            <a href="addiction.html" class="nav-link">ADDICTION</a>
+            <a href="the-choice.html" class="nav-link">THE CHOICE</a>
+            <a href="break-free.html" class="nav-link">BREAK FREE</a>
+            <a href="reality.html" class="nav-link">REALITY</a>
+            <a href="warning.html" class="nav-link">WARNING</a>
+            <a href="artist.html" class="nav-link">ARTIST MODE</a>
+            <a href="contact.html" class="nav-link">ABOUT</a>
+        </div>
+    </nav>
+
+    <main class="home-container">
+        <section class="hero-section">
+            <div class="glitch-container">
+                <h1 class="glitch-text" data-text="WAKE UP">WAKE UP</h1>
+            </div>
+            
+            <div class="typing-text" id="typingText"></div>
+            
+            <div class="warning-box">
+                <p class="blink">⚠ SYSTEM ALERT ⚠</p>
+                <p>You are living in a digital prison.</p>
+                <p>The algorithm controls what you see.</p>
+                <p>Your choices can be shaped by what the system shows you.</p>
+            </div>
+        </section>
+
+
+
+        <section class="matrix-quote">
+            <blockquote>
+                <p class="quote-text">
+                    "The Matrix is a system, Neo. That system is our enemy. When you're inside, 
+                    you look around, what do you see? Businessmen, teachers, lawyers, carpenters. 
+                    The very minds of the people we are trying to save."
+                </p>
+                <cite>— Morpheus, The Matrix</cite>
+            </blockquote>
+        </section>
+
+        <section class="question-section">
+            <div class="question-box">
+                <h2>How long have you been scrolling?</h2>
+                <p>Platforms can estimate how long you might stay from behavioral signals.</p>
+                <p>It knows what will keep you engaged.</p>
+                <p>It feeds you content designed to keep you trapped.</p>
+                <p class="emphasis">You think you are choosing. You are being chosen.</p>
+            </div>
+        </section>
+
+        <section class="call-to-action">
+            <div class="cta-box">
+                <h2>You have two options:</h2>
+                <div class="choice-buttons">
+                    <button class="blue-pill" onclick="sleepChoice()">
+                        <span>Stay Asleep</span>
+                        <small>Continue scrolling</small>
+                    </button>
+                    <button class="red-pill" onclick="wakeChoice()">
+                        <span>Wake Up</span>
+                        <small>See the truth</small>
+                    </button>
+                </div>
+                <p class="choice-result" id="choiceResult"></p>
+            </div>
+        </section>
+    <section class="content-section artist-note"><h2>ART / SURVEILLANCE</h2><p>Every click can become a signal for a platform. As an artist, I find it unsettling that visibility can depend on how easily a work fits an engagement model. This website asks what happens when creative expression refuses that model.</p><p><a href="artist.html">Enter Artist Mode →</a></p></section>
+    </main>
+
+    <footer class="site-footer">
+        <p>The question is not how deep the rabbit hole goes, but whether you're ready to find out.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
